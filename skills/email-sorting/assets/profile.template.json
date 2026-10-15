@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "profile_version": 1,
+  "status": "draft",
+  "provider": "",
+  "account": "",
+  "mailbox_type": "",
+  "business_context": "",
+  "tool": {"name": "", "verified_capabilities": []},
+  "sample_scope": {
+    "lookback_days": 30,
+    "max_conversations": 30,
+    "locations": ["Inbox", "Sent"],
+    "exclusions": [],
+    "read_permission_record": ""
+  },
+  "inbox_behavior": "undecided",
+  "sort_unit": "message",
+  "stages": [
+    {"key": "action", "name": "10 Action", "provider_id": ""},
+    {"key": "waiting", "name": "20 Waiting", "provider_id": ""},
+    {"key": "reading", "name": "30 Reading", "provider_id": ""},
+    {"key": "filed", "name": "90 Filed", "provider_id": ""}
+  ],
+  "topics": [],
+  "reference_destinations": [],
+  "owners": [],
+  "human_signal_meanings": {},
+  "sender_rules": [],
+  "managed_label_or_category_ids": [],
+  "critical_review_criteria": [
+    "Suspected fraud or unexpected account-access changes",
+    "Payment-detail changes",
+    "Legal demands",
+    "Urgent customer complaints"
+  ],
+  "follow_up": {"timezone": "", "write_dates": false},
+  "model_preferences": {"primary": "current-agent", "escalation": "human-review"},
+  "setup_approval_record": "",
+  "structure_verified_at": "",
+  "run_mode": "on-demand",
+  "auto_apply": false
+}

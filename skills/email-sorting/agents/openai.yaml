@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email Sorting"
+  short_description: "Customize email sorting with human review"
+  default_prompt: "Use $email-sorting to learn my workflow, inspect an approved email sample read-only, and recommend a folder and category setup for my business."

@@ -38,6 +38,16 @@ It ships with:
 - parallel router generation that sends the same prompt to both image models at the same time, producing two versions to compare without running them one after another,
 - a fully agent-runnable setup with step-by-step instructions in [`SETUP.md`](skills/generate-me/SETUP.md).
 
+### 📬 [`email-sorting`](skills/email-sorting) - customize an email workflow for your business
+
+Start with a read-only consultation, keep using Gmail or Outlook, and talk directly to your AI assistant. The skill asks about your workflow, reviews an agreed sample of email, recommends folders and categories, and adjusts the recommendations from your feedback. It creates only the approved structure, then proposes sorting batches for human review before any mail moves.
+
+The starting framework is **10 Action / 20 Waiting / 30 Reading / 90 Filed**, with topics, owners and reference folders customized to the business. Gmail uses labels; Outlook/Microsoft 365 uses folders and categories. Other providers get a capability check and a manual path when direct writes are unavailable.
+
+It ships with a first-run setup guide, provider guides, a blank private profile and an offline workspace initializer. It has no company-specific data, personal information, fixed model or paid API dependency. It does not send, delete, change read state or turn on automatic filing. Members need their own authorized email connection; read-only connectors support recommendations, while setup and sorting need write-capable tools and separate approval.
+
+Read the [installation guide](skills/email-sorting/README.md), or download the [skill ZIP](skills/email-sorting/email-sorting.zip). Then tell your agent: **"Use email-sorting to learn my workflow and recommend my setup from a read-only sample. Let me review it before changing anything."**
+
 ### 🔀 [`model-router`](skills/model-router) — run Claude Code builds on the subscriptions you already pay for
 
 Adds a local "switchboard" ([CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)) that holds your OTHER subscription logins — ChatGPT, Gemini, Grok, Kimi — so Claude Code can send work to those models with **no API keys and no per-token bills**. Repackages the [RoboNuggets model-router plugin](https://github.com/robonuggets/model-router) (CC BY 4.0) with a one-command installer.
