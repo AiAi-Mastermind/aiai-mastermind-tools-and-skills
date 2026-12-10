@@ -1,22 +1,16 @@
-# Google Ads Mastery: Campaign Checkup — Claude Skill
+# gam-campaign-checkup has moved
 
-## What this is
+This skill grew into two skills that now live on the **AiAi Mastermind connector**, for AiAi Mastermind members who are captive insurance agents. They are no longer downloaded.
 
-This skill turns Claude into your Google Ads Mastery campaign coach. It evaluates your ALREADY-LAUNCHED AIAI Mastermind Google Ads campaign exactly the way Phillip teaches in the GAM Deep Dive workshop: find your numbers, calculate Cost Per Quote and Cost Per Acquisition, get your Signal Light (Green / Yellow / Red), diagnose your search terms and competition, and commit to ONE action for the week. It is for members whose campaign was installed through AIAI Mastermind — it does not set up new campaigns.
+- **`google-ads-management-captive-insurance-agents`** is this checkup, updated: your six numbers, Cost Per Quote and Cost Per Acquisition, the Green / Yellow / Red light and one move a week, plus an optional weekly brief shown as a dashboard.
+- **`google-ads-launcher-captive-insurance-agents`** is new: your own AI agent builds your six launch campaigns (all created paused) and your call conversion actions.
 
-## Install in Claude (claude.ai)
+## How to use them
 
-1. Go to claude.ai > Settings > Capabilities > Skills (on some plans: Settings > Features).
-2. Click "Upload skill" and choose `gam-campaign-checkup.zip` (download it from this folder first).
-3. Start a new chat and say: "How are my Google Ads doing?"
+1. In your AI app (Grok Bot, Claude, Claude Code, ChatGPT or Codex), add a connector with the address `https://mastery.insight2impactai.com/mcp`.
+2. Sign in with your Mastery login and approve.
+3. Ask your agent: "Launch my Google Ads" or "How are my Google Ads doing this week?"
 
-## What to have ready
+Step-by-step setup for each app is on the [connect page](https://mastery.insight2impactai.com/resources?tab=connect), or ask AI Phil in the Mastery portal.
 
-- A screenshot (or CSV) of your Google Ads Campaigns view showing total spend, conversions, and the date range (last 30 days is standard).
-- Your campaign report: on your personal computer, agency website dashboard > Campaign > Statistics > SAME date range > download (orange button, bottom right). Filter to your Google Ads tracking URL only.
-- Optional but powerful: households closed from Google Ads leads (from your CRM or commission tracker) and your own LTV per household.
-
-## Support
-
-- Wednesday Huddle (bring your Signal Light and your one action item): aiaimastermind.com/adsmasteryzoom
-- Help with your install or account: aiaimastermind.com/adextracare
+If you installed the old version, you can delete its folder (`~/.claude/skills/gam-campaign-checkup`) or remove it from claude.ai under Settings > Capabilities > Skills.
