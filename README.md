@@ -61,6 +61,12 @@ What you get after install:
 
 Your Claude login never touches the proxy (that keeps you inside Anthropic's terms), and all logins stay on your machine. Setup is agent-runnable: see the install prompt below.
 
+### 📰 [`last30days`](skills/last30days), what real people said about any topic in the last 30 days
+
+Matt Van Horn's open-source [last30days](https://github.com/mvanhorn/last30days-skill) research skill (MIT), set up for members. Your agent searches Reddit, X, YouTube, TikTok, Hacker News and the web for the last 30 days and brings back a short, dated, cited brief. Use it before a meeting, for a content plan, or as a weekly "is there an easier way to do this now?" check on the jobs you care about.
+
+Works in any AI app. Connected to the AiAi Mastermind connector, just ask your agent: **"Use the AiAi Mastermind last30days skill."** It installs the real engine where your app allows it (the Grok Bot marketplace, Claude Code, claude.ai, Codex and others) and uses a lighter built-in method where it doesn't. Mac members with the Agent Chrome kit can add [`last30days-plus`](skills/last30days-plus) below for extra X, Perplexity and Facebook/Instagram lanes.
+
 ### 📊 Google Ads skills for captive agents: moved to the AiAi Mastermind connector
 
 `gam-campaign-checkup` grew into two skills. They now live on the AiAi Mastermind connector for AiAi Mastermind members who are captive insurance agents, and they are no longer downloaded:
