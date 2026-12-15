@@ -48,6 +48,12 @@ It ships with a first-run setup guide, provider guides, a blank private profile 
 
 Read the [installation guide](skills/email-sorting/README.md), or download the [skill ZIP](skills/email-sorting/email-sorting.zip). Then tell your agent: **"Use email-sorting to learn my workflow and recommend my setup from a read-only sample. Let me review it before changing anything."**
 
+### ☀️ [`morning-sort`](skills/morning-sort) - the light version of email-sorting, for Grok Bot or any chat AI employee
+
+One AI does the whole job: no scripts, no extra models, no new app. On the first run your employee warns you about usage, writes your email bylaw with you (**Action / Waiting / FYI / Filed**), learns about you while it reads your mail (your work, the people who matter, your rhythms and how you write, saved only when you confirm), sorts 15 at a time with you and turns every correction into a rule. Then it saves the skill as **Morning Sort** and offers a weekday routine and a Friday tune-up. It never sends, deletes or unsubscribes, and moves mail only when you say yes.
+
+Tell your employee: **"Get the Morning Sort skill from Mastery and set it up with me. Warn me about usage first."** Or paste [SKILL.md](skills/morning-sort/SKILL.md) into any chat.
+
 ### 🔀 [`model-router`](skills/model-router) — run Claude Code builds on the subscriptions you already pay for
 
 Adds a local "switchboard" ([CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)) that holds your OTHER subscription logins — ChatGPT, Gemini, Grok, Kimi — so Claude Code can send work to those models with **no API keys and no per-token bills**. Repackages the [RoboNuggets model-router plugin](https://github.com/robonuggets/model-router) (CC BY 4.0) with a one-command installer.
