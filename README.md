@@ -73,6 +73,12 @@ Matt Van Horn's open-source [last30days](https://github.com/mvanhorn/last30days-
 
 Works in any AI app. Connected to the AiAi Mastermind connector, just ask your agent: **"Use the AiAi Mastermind last30days skill."** It installs the real engine where your app allows it (the Grok Bot marketplace, Claude Code, claude.ai, Codex and others) and uses a lighter built-in method where it doesn't. Mac members with the Agent Chrome kit can add [`last30days-plus`](skills/last30days-plus) below for extra X, Perplexity and Facebook/Instagram lanes.
 
+### 🔎 [`prompt-audit`](skills/prompt-audit), find the instructions holding your AI employee back
+
+Anthropic's official [prompt audit guide](https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/prompt-audit.md) (Apache 2.0), set up for members. Your agent reads the instructions behind your AI employee, project, skill or `CLAUDE.md` and finds rules that contradict each other, facts that went stale and wording written for older models. You get a report and before-and-after edits. Nothing changes until you say yes.
+
+It reads Anthropic's guide live, so you always get the current version, and uses a lighter built-in method in apps that can't open it. Tell your agent: **"Use the AiAi Mastermind prompt-audit skill on my instructions. Show me the changes before you make any."**
+
 ### 📊 Google Ads skills for captive agents: moved to the AiAi Mastermind connector
 
 `gam-campaign-checkup` grew into two skills. They now live on the AiAi Mastermind connector for AiAi Mastermind members who are captive insurance agents, and they are no longer downloaded:
